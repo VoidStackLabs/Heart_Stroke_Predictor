@@ -1,8 +1,11 @@
 # ❤️ Heart Stroke Predictor
 
-\<p align="center"> \*\*An Machine Learning-Based Health Risk Prediction Application\*\* \</p>
+**A Machine Learning-Based Health Risk Prediction Application**
 
-\<p align="center"> \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" /> \<img src="[https://img.shields.io/badge/Machine%20Learning-Classification-orange](https://img.shields.io/badge/Machine%20Learning-Classification-orange)" /> \<img src="[https://img.shields.io/badge/Project-Healthcare-red](https://img.shields.io/badge/Project-Healthcare-red)" /> \<img src="[https://img.shields.io/badge/Status-In%20Development-yellow](https://img.shields.io/badge/Status-In%20Development-yellow)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Classification-orange)
+![Project](https://img.shields.io/badge/Project-Healthcare-red)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 
 ## 📌 Overview
 
@@ -32,7 +35,7 @@ The goal is to build an end-to-end prediction application covering data preproce
 4. **Feature Engineering** – Prepare categorical and numerical features.
 5. **Data Preprocessing** – Apply encoding, scaling, and appropriate transformations.
 6. **Model Training** – Train and compare classification algorithms.
-7. **Model Evaluation** – Evaluate using precision, recall, F1-score, ROC-AUC, and confusion matrix.
+7. **Model Evaluation** – Evaluate using precision, recall, F1-score, ROC-AUC, and a confusion matrix.
 8. **Prediction Application** – Integrate the selected model into an interactive application.
 
 ## 🛠️ Technology Stack
@@ -41,12 +44,12 @@ The goal is to build an end-to-end prediction application covering data preproce
 - **Data Manipulation:** Pandas, NumPy
 - **Data Visualization:** Matplotlib, Seaborn
 - **Machine Learning:** Scikit-learn
-- **Application Framework:** To be specified
+- **Application Framework:** To be confirmed
 - **Development Environment:** Jupyter Notebook / Python
 
 ## 📊 Dataset
 
-The project uses a healthcare dataset containing demographic and health-related attributes.
+The project is intended to use a healthcare dataset containing demographic and health-related attributes.
 
 Potential features include:
 
@@ -61,22 +64,22 @@ Potential features include:
 - Residence type
 - Stroke outcome
 
-The dataset source and licensing information should be documented here.
+Add the dataset source, license, and exact feature descriptions here once confirmed.
 
 ## 📈 Model Evaluation
 
-The model will be evaluated using:
+The model should be evaluated using metrics such as:
 
-| Metric           | Purpose                                |
-| ---------------- | -------------------------------------- |
-| Accuracy         | Overall classification correctness     |
-| Precision        | Reliability of positive predictions    |
-| Recall           | Ability to identify positive cases     |
-| F1-Score         | Balance between precision and recall   |
-| ROC-AUC          | Ability to distinguish between classes |
-| Confusion Matrix | Breakdown of classification results    |
+| Metric | Purpose |
+|---|---|
+| Accuracy | Overall classification correctness |
+| Precision | Reliability of positive predictions |
+| Recall | Ability to identify positive cases |
+| F1-Score | Balance between precision and recall |
+| ROC-AUC | Ability to distinguish between classes |
+| Confusion Matrix | Breakdown of classification results |
 
-Because healthcare prediction involves potentially serious consequences, recall, precision, class imbalance, and false-negative rates deserve particular attention.
+Because healthcare prediction involves potentially serious consequences, pay particular attention to recall, precision, class imbalance, and false-negative rates. Do not report performance claims until they have been measured on an appropriate test set.
 
 ## 🚀 Installation
 
@@ -84,35 +87,24 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/VoidStackLabs/Heart_Stroke_Predictor.git
-```
-
-Navigate to the project directory:
-
-```bash
 cd Heart_Stroke_Predictor
 ```
 
-Create a virtual environment:
+Create and activate a virtual environment:
 
+**Windows**
 ```bash
 python -m venv .venv
-```
-
-Activate the environment:
-
-**Windows:**
-
-```bash
 .venv\Scripts\activate
 ```
 
-**Linux / macOS:**
-
+**Linux / macOS**
 ```bash
+python -m venv .venv
 source .venv/bin/activate
 ```
 
-Install dependencies:
+Install dependencies after adding the project's `requirements.txt`:
 
 ```bash
 pip install -r requirements.txt
@@ -120,48 +112,43 @@ pip install -r requirements.txt
 
 ## ▶️ Usage
 
-Once the application setup and entry point are finalized, run:
+The application entry point and run command will be documented here once the application structure is finalized.
+
+For example, if the entry point is `app.py`:
 
 ```bash
 python app.py
 ```
 
-Update this command if the application uses a different framework or entry point.
+## 📁 Suggested Project Structure
 
-## 📁 Project Structure
+The following is a suggested structure; update it to match the files actually committed to this repository.
 
 ```text
 Heart_Stroke_Predictor/
-│
 ├── data/
 │   └── dataset.csv
-│
 ├── notebooks/
 │   └── exploratory_analysis.ipynb
-│
 ├── models/
 │   └── model.pkl
-│
 ├── src/
 │   ├── preprocessing.py
 │   ├── train.py
 │   └── predict.py
-│
 ├── app.py
 ├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
 
-_The structure above is a suggested organization, not a verified listing of the current repository._
-
 ## 🔮 Future Improvements
 
 - Compare multiple classification algorithms.
-- Improve model performance through hyperparameter tuning.
+- Tune model hyperparameters using a robust validation strategy.
 - Address class imbalance using appropriate techniques.
-- Add explainability using SHAP.
-- Build an interactive dashboard.
+- Add model explainability with tools such as SHAP.
+- Build an interactive application or dashboard.
 - Deploy the application.
 - Monitor model performance and potential data drift.
 
@@ -171,10 +158,8 @@ _The structure above is a suggested organization, not a verified listing of the 
 
 Machine Learning | Artificial Intelligence | Software Engineering
 
-GitHub: [https://github.com/VoidStackLabs](https://github.com/VoidStackLabs)
+[GitHub: VoidStackLabs](https://github.com/VoidStackLabs)
 
 ---
 
-\<p align="center">
-&#x20; \*\*Built with curiosity. Powered by Machine Learning.\*\*
-\</p>
+**Built with curiosity. Powered by Machine Learning.**
